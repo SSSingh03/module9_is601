@@ -1,3 +1,4 @@
+docker compose up --build
 # tests/integration/test_fastapi_calculator.py
 
 import pytest  # Import the pytest framework for writing and running tests
